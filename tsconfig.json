@@ -10,6 +10,7 @@
     "allowSyntheticDefaultImports": true,
     // ESM doesn't yet support JSON modules.
     "resolveJsonModule": false,
+    "types": ["node"],
     "lib": ["ES2022", "DOM"],
     "pretty": true,
     "newLine": "lf",
